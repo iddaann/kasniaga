@@ -58,7 +58,7 @@ const AppShell: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-dvh overflow-x-clip text-slate-900">
+    <div className="relative min-h-screen touch-pan-y text-slate-900">
       <AmbientBackdrop />
 
       {/* Floating Toast Notification */}

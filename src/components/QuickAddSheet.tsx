@@ -339,7 +339,7 @@ export const QuickAddSheet: React.FC<QuickAddSheetProps> = ({
         </div>
 
         {/* Scrollable Form Body */}
-        <form onSubmit={handleSave} className="flex-1 space-y-3.5 overflow-y-auto px-4 pb-6 pt-3">
+        <form onSubmit={handleSave} className="flex-1 space-y-3.5 overflow-y-auto overscroll-contain touch-pan-y px-4 pb-6 pt-3">
           {/* MODE 1: PENJUALAN */}
           {mode === 'sale' && (
             <>

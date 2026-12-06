@@ -13,16 +13,24 @@
   -webkit-tap-highlight-color: transparent;
 }
 
-html,
+html {
+  margin: 0;
+  padding: 0;
+  height: auto;
+  background: #edf2ff;
+  -webkit-overflow-scrolling: touch;
+}
+
 body {
   margin: 0;
   padding: 0;
   font-family: var(--font-sans);
   color: var(--ink-primary);
   background: #edf2ff;
-  min-height: 100dvh;
-  overflow-x: hidden;
-  overscroll-behavior-y: contain;
+  min-height: 100%;
+  overflow-x: clip;
+  overflow-y: visible;
+  touch-action: pan-y;
 }
 
 .tabular-nums {
